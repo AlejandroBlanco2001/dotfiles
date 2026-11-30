@@ -213,6 +213,7 @@
     mpv
     grim
     wl-clipboard
+    mitmproxy
     llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode
     (vscode-with-extensions.override {
       vscodeExtensions = with vscode-extensions;
