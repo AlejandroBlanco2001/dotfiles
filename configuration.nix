@@ -101,7 +101,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.isaac = {
     isNormalUser = true;
-    extraGroups = ["wheel" "podman"]; # Enable ‘sudo’ for the user.
+    extraGroups = ["wheel" "podman" "dialout"]; # Enable ‘sudo’ for the user.
     packages = with pkgs; [
       tree
     ];
@@ -214,6 +214,7 @@
     grim
     wl-clipboard
     mitmproxy
+    esphome
     llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode
     (vscode-with-extensions.override {
       vscodeExtensions = with vscode-extensions;
